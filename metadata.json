@@ -1,0 +1,8 @@
+{
+  "name": "portsaid football",
+  "description": "تطبيق حجز ملاعب كرة القدم في بورسعيد مع مواعيد الحجوزات المباشرة والدفع الإلكتروني الفوري.",
+  "requestFramePermissions": [],
+  "majorCapabilities": [
+    "MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"
+  ]
+}
