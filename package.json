@@ -10,7 +10,8 @@
     "clean": "rm -rf dist server.js",
     "lint": "tsc --noEmit",
     "cap:sync": "npm run build && npx cap sync android",
-    "cap:open": "npx cap open android"
+    "cap:open": "npx cap open android",
+    "cap:build:debug": "npm run cap:sync && ./android/gradlew -p android assembleDebug"
   },
   "dependencies": {
     "@capacitor/android": "7",
