@@ -1,0 +1,12 @@
+{
+	"appId": "com.portsaidfootball.app",
+	"appName": "portsaid football",
+	"webDir": "dist",
+	"server": {
+		"androidScheme": "https"
+	},
+	"android": {
+		"backgroundColor": "#081A3A",
+		"allowMixedContent": false
+	}
+}
